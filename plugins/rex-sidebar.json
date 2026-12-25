@@ -2,7 +2,7 @@
   "$schema": "https://bedirhangull.github.io/rex-plugin-registry/plugin.schema.json",
   "id": "rex-sidebar",
   "name": "Rex Sidebar",
-  "description": "Right-hand workspace sidebar (Rex 1.1 native Lua block & TUI) beside coding agents for Git diffs, history, PR checks/reviews, subagents, scripts, and tasks.",
+  "description": "Right-hand workspace sidebar beside coding agents for Git diffs, commit history, GitHub PR checks and reviews, subagents, project scripts, and live task logs.",
   "type": "integration",
   "repository": "https://github.com/HanryYu/rex-sidebar",
   "author": {
